@@ -1,0 +1,111 @@
+/* =========================
+   RESET & BASE
+========================= */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+html, body {
+  height: 100%;
+  background: #f4f6f8;
+}
+
+/* =========================
+   CENTERING CONTAINER
+========================= */
+.center-container {
+  display: flex;
+  justify-content: center; /* horizontal center */
+  align-items: center;     /* vertical center */
+  height: 100vh;           /* full viewport height */
+  padding: 20px;
+}
+
+/* =========================
+   LOGIN CARD
+========================= */
+.card {
+  background: #fff;
+  padding: 40px 30px;
+  border-radius: 16px;
+  border: 2px solid #2c6fb7; /* border highlight */
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+  width: 350px;
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.12);
+}
+
+.card h2 {
+  margin-bottom: 25px;
+  color: #1b4f8c;
+  font-weight: 600;
+}
+
+/* =========================
+   INPUTS
+========================= */
+.card input {
+  display: block;
+  width: 100%;
+  margin: 12px 0;
+  padding: 14px 16px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+}
+
+.card input:focus {
+  border-color: #2c6fb7;
+  box-shadow: 0 0 8px rgba(44, 111, 183, 0.3);
+  outline: none;
+}
+
+/* =========================
+   BUTTONS
+========================= */
+.card button {
+  width: 100%;
+  margin: 12px 0;
+  padding: 14px 0;
+  background: #2c6fb7;
+  color: #fff;
+  font-weight: 600;
+  font-size: 1rem;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  box-shadow: 0 5px 15px rgba(44, 111, 183, 0.2);
+}
+
+.card button:hover {
+  background: #1b4f8c;
+  transform: translateY(-2px);
+  box-shadow: 0 7px 20px rgba(44, 111, 183, 0.25);
+}
+
+/* =========================
+   LINKS
+========================= */
+.card .link {
+  color: #2c6fb7;
+  cursor: pointer;
+  font-weight: 500;
+  margin-top: 12px;
+  display: block;
+  transition: color 0.2s ease;
+}
+
+.card .link:hover {
+  color: #1b4f8c;
+  text-decoration: underline;
+}
